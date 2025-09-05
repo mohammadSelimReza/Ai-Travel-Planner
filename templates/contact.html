@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Contact Message</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #f9f9f9;
+            padding: 20px;
+        }
+        .container {
+            background-color: white;
+            padding: 24px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            max-width: 600px;
+            margin: auto;
+        }
+        h2 {
+            color: #2c3e50;
+            margin-bottom: 16px;
+        }
+        p {
+            margin: 8px 0;
+        }
+        span.label {
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>New Contact Message</h2>
+        <p><span class="label">Name:</span> {{ first_name }} {{ last_name }}</p>
+        <p><span class="label">Email:</span> {{ email }}</p>
+        <p><span class="label">Phone:</span> {{ phone }}</p>
+        <p><span class="label">Message:</span></p>
+        <p>{{ message }}</p>
+    </div>
+</body>
+</html>
